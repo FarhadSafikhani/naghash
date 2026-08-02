@@ -1,0 +1,9 @@
+node_modules
+dist
+output/*
+!output/.gitkeep
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
